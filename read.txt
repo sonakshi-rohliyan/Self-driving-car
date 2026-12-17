@@ -3,3 +3,5 @@ Things i want to improve
 - Make a car on canva and import it
 - Curve the road
 - Make the car move like an actual car instead of just left right changing lanes
+- Make a fitness function that penalizes for not being in center lanes
+- Make a fitness function that penalizes for going too side ways

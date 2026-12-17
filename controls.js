@@ -10,7 +10,7 @@ class Controls{
                 this.#addKeyboardListeners();
                 break;
             case "DUMMY":
-                this.reverse = true;
+                this.forward = true;
                 break;
         }
         // '#' is for private method

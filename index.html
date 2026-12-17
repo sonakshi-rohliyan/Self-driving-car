@@ -4,7 +4,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <canvas id="myCanvas"> </canvas>
+    <canvas id="carCanvas"> </canvas>
+    <div id = "verticalButtons">
+        <button onclick="save()">"save"</button>
+        <button onclick="discard()">"delete"</button>
+        <button onclick="exportBrain()">"export brain"</button>
+        <button onclick="load()">"load brain"</button>
+    </div>
     <script src="sensor.js"></script>
     <script src="network.js"></script>
     <script src="utils.js"></script>
