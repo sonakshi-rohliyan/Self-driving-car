@@ -1,11 +1,19 @@
 class Controls{
-    constructor(){
+    constructor(controlType){
         this.forward = false;
         this.left = false;
         this.right = false;
         this.reverse = false;
 
-        this.#addKeyboardListeners(); // '#' is for private method
+        switch(controlType){
+            case "KEYS":
+                this.#addKeyboardListeners();
+                break;
+            case "DUMMY":
+                this.reverse = true;
+                break;
+        }
+        // '#' is for private method
     }
 
     #addKeyboardListeners(){
@@ -26,6 +34,7 @@ class Controls{
             }
             // console.table(this); to check on console on browser if this is working
         }
+
         document.onkeyup = (event) => {
             switch(event.key){
                 case "ArrowLeft":
