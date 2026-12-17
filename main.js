@@ -5,7 +5,6 @@ const ctx = canvas.getContext("2d");
 const road = new Road(canvas.width/2, canvas.width*0.9,3);
 const lanecount = road.laneCount;
 const car = new Car(road.getLaneCenter(Math.floor(lanecount/2)),100, 30,50);
-car.draw(ctx);
 
 animate();
 function animate(){
@@ -17,6 +16,7 @@ function animate(){
 
     road.draw(ctx);
     car.draw(ctx);
+    ctx.restore();
     requestAnimationFrame(animate); //calls animate function again and again to create animation
 
 }
